@@ -131,3 +131,49 @@ cd Fake-News-Detector
 pip install -r requirements.txt
 
 python app.py
+Then open:
+
+http://127.0.0.1:5000
+
+📁 Project Structure
+
+Fake-News-Detector/
+│
+├── app.py
+├── model.pkl
+├── vectorizer.pkl
+├── Fake.csv
+├── True.csv
+├── requirements.txt
+├── FinalReport.docx
+│
+├── templates/
+│   └── index.html
+
+📌 Limitations
+Model does not verify source credibility
+Performance depends on dataset quality
+Cannot detect sarcasm or context-heavy misinformation
+
+🚀 Future Improvements
+Use transformer models (BERT / RoBERTa)
+Add fact-checking API integration
+Deploy online (Render / HuggingFace Spaces)
+Improve dataset diversity
+
+👨‍💻 Authors
+Lynn Nassar
+Ziad Audi
+
+📚 Technologies Used
+Python
+Scikit-learn
+Pandas
+NLTK
+TF-IDF
+Flask
+HTML / CSS
+
+⭐ Acknowledgements
+
+Special thanks to our NLP course instructor, Dr. Ali Ballout and open-source datasets that made this project possible.
